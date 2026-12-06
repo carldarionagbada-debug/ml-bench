@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 124" width="860" height="124" role="img" aria-label="ml-bench">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#102115" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4ADE80" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="0" y="0" width="860" height="124" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .t { font: 700 26px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #ECFDF5; }
+    .s { font: 400 13px "SFMono-Regular", Consolas, monospace; fill: #86EFAC; }
+    .k { font: 600 11px "SFMono-Regular", Consolas, monospace; fill: #4ADE80; letter-spacing: 0.08em; }
+  </style>
+  <rect x="0.5" y="0.5" width="859" height="123" rx="12" fill="#060A07" stroke="#1A2E20"/>
+  <rect x="1" y="1" width="858" height="122" rx="11" fill="url(#g)" opacity="0.8"/>
+  <g clip-path="url(#c)">
+    <rect x="0" y="0" width="220" height="2.5" fill="url(#b)">
+      <animateTransform attributeName="transform" type="translate" from="-220 0" to="880 0" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="28" y="34" class="k">PYTHON // MACHINE LEARNING BENCHMARK</text>
+  <text x="28" y="72" class="t">ml-bench</text>
+  <text x="28" y="98" class="s">Pure-Python classifiers (k-NN, Gaussian NB, Logistic Regression) with 5-fold CV</text>
+  <circle cx="826" cy="30" r="4" fill="#4ADE80">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
